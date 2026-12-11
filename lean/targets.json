@@ -24,6 +24,30 @@
           "value": "对度量维数为二的 θ 图，这一上界把问题 29 中每个矩阵的等式判定化为是否存在重特征值。\n\n每条路径上的二阶递推把内部顶点处的值表示为端点处的值与该路径上紧随端点的第一个值的函数。证明施加两个端点方程后计算剩余自由度，并对那些无法由两端值经递推确定其初值的路径分情形处理。由此得到特征空间的维数至多为二，而两个矩阵均为实对称矩阵，所以该维数也等于代数重数。"
         }
       },
+      "review": {
+        "boundary_cases": "A length-one path is included and repeated lengths are included. Real parameters outside the spectrum have multiplicity zero.",
+        "correspondence": {
+          "conclusion": "Every eigenvalue of $L$ and every eigenvalue of $Q$ has multiplicity at most two.",
+          "correspondence": "The sorted natural lengths with 1≤a and 2≤b represent every simple theta graph in the convention at note.tex lines 437–439. Length one contributes the terminal edge and zero internal vertices, so the permitted triple (1,2,2) gives an actual direct-edge graph. Characteristic-root multiplicity at arbitrary real values extends the spectral multiplicity by zero, which makes the bound for both signs exactly the uniform theorem at lines 454–457. The main-result role and fields describe the same domain and bound.",
+          "definitions": "A simple theta graph $\\Theta_{a,b,c}$ consists of three internally disjoint paths of edge lengths $a,b,c$ with the same two terminals, with precisely the edges along those paths. For adjacency matrix $A$ and diagonal degree matrix $D$, $M_e=D-eA$, with $L=M_1$ and $Q=M_{-1}$. Multiplicity is algebraic eigenvalue multiplicity and $\\operatorname{mm}_X$ is the maximum of it over the spectrum of $X$.",
+          "hypotheses": "$1\\le a\\le b\\le c$ and $b\\ge2$, so at most one terminal-to-terminal path is a direct edge.",
+          "reviewer": "site-review-Cx9PcFWxbQRIxWeF-2eHYG4jt_JTPhqpQoVfmaRa59k",
+          "scope": "Original curated target direct-9e15ef3fc64428dc4e5fc6a6 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "The graph $\\Theta_{a,b,c}$ consists of three paths of edge lengths $a,b,c$ with the same two terminals and disjoint interiors. Its edges are exactly the edges of those paths. For a graph $G$ with adjacency matrix $A$ and diagonal degree matrix $D$, put $M_e=D-eA$ for $e\\in\\{1,-1\\}$. Thus $L=M_1$ is its Laplacian and $Q=M_{-1}$ its signless Laplacian. Multiplicity means algebraic multiplicity, the order of a real root of $\\det(zI-X)$ for the matrix $X$, extended by zero at real numbers outside the spectrum. For every integer triple $1\\le a\\le b\\le c$ with $b\\ge2$, every $e\\in\\{1,-1\\}$, and every real $\\lambda$, the multiplicity of $\\lambda$ for $M_e$ on $\\Theta_{a,b,c}$ is at most two. The length $a=1$ represents a direct edge between the terminals."
+        },
+        "dependencies": "Interior recurrence, its sine formula at a singular path, and dimension bounds from the two terminal equations. The real spectral theorem identifies eigenvalue multiplicity with dimension.",
+        "domains": "$a,b,c$ are edge lengths in $\\mathbb N$. The Laplacian sign $e$ and eigenvalue $\\lambda$ are real.",
+        "evidence": {
+          "audit_sha256": "3f6f9da2e7c0679bff11d087e7ee649d0424efe6ad2e8f0cf7ca0959804fb5bc",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6492beaac8c516c1f64c1901201fb83980e131dc41326ba20819329de3db2f12"
+        },
+        "nonvacuity": "The accompanying theta-census.json contains the simple triple $(1,2,2)$, which has one direct edge and two length-two paths, for both signs.",
+        "preparer": "site-publication-314ea2f986550c517c2110eec2693f96402fb859",
+        "reviewer": "site-review-Cx9PcFWxbQRIxWeF-2eHYG4jt_JTPhqpQoVfmaRa59k",
+        "source_sha256": "6ed06a3862df270cefc1a57c403436f2ca579b58816dc902eeba2a2e01e95623",
+        "target_digest": "474bdb59a5d6bf98ab41bab241bd2c947219418fe4d78babb7be976ce50b82b6"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "314ea2f986550c517c2110eec2693f96402fb859",
         "sha256": "6ed06a3862df270cefc1a57c403436f2ca579b58816dc902eeba2a2e01e95623"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "474bdb59a5d6bf98ab41bab241bd2c947219418fe4d78babb7be976ce50b82b6"
     }
   }
