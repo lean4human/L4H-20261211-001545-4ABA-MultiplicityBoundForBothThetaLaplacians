@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-001545-4ABA-MultiplicityBoundForBothThetaLaplacians",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "The graph $\\Theta_{a,b,c}$ consists of three paths of edge lengths $a,b,c$ with the same two terminals and disjoint interiors. Its edges are exactly the edges of those paths. For a graph $G$ with adjacency matrix $A$ and diagonal degree matrix $D$, put $M_e=D-eA$ for $e\\in\\{1,-1\\}$. Thus $L=M_1$ is its Laplacian and $Q=M_{-1}$ its signless Laplacian. Multiplicity means algebraic multiplicity, the order of a real root of $\\det(zI-X)$ for the matrix $X$, extended by zero at real numbers outside the spectrum. For every integer triple $1\\le a\\le b\\le c$ with $b\\ge2$, every $e\\in\\{1,-1\\}$, and every real $\\lambda$, the multiplicity of $\\lambda$ for $M_e$ on $\\Theta_{a,b,c}$ is at most two. The length $a=1$ represents a direct edge between the terminals.",
+          "title": "Multiplicity bound for both theta Laplacians",
+          "value": "For theta graphs of metric dimension two, the bound reduces the equality in Problem 29 for each matrix to the presence of a repeated eigenvalue.\n\nA second-order recurrence along each path expresses every interior value in terms of a terminal value and the first value on that path. The proof counts the remaining degrees of freedom after imposing the two terminal equations, treating separately the paths whose recurrence fails to determine their initial value from the two endpoints. These counts bound the eigenspace dimension by two, which is also the algebraic multiplicity because the matrices are real symmetric."
+        },
+        "zh": {
+          "statement": "图 $\\Theta_{a,b,c}$ 由三条边数分别为 $a,b,c$ 的路径组成。这三条路径共用两个端点，内部顶点两两不交，图的边恰为这三条路径的边。对邻接矩阵为 $A$、以各顶点的度为对角元的矩阵为 $D$ 的图 $G$，令 $M_e=D-eA$，其中 $e\\in\\{1,-1\\}$。拉普拉斯矩阵为 $L=M_1$，无符号拉普拉斯矩阵为 $Q=M_{-1}$。重数指代数重数，即实数作为矩阵 $X$ 的特征多项式 $\\det(zI-X)$ 的根的重数。谱以外的实数重数记为零。对任意满足 $1\\le a\\le b\\le c$ 且 $b\\ge2$ 的整数三元组、任意 $e\\in\\{1,-1\\}$ 和任意实数 $\\lambda$，$\\lambda$ 在 $\\Theta_{a,b,c}$ 的 $M_e$ 中的重数至多为二。长度 $a=1$ 表示两个端点间的一条直连边。",
+          "title": "θ 图的两种拉普拉斯矩阵的重数上界",
+          "value": "对度量维数为二的 θ 图，这一上界把问题 29 中每个矩阵的等式判定化为是否存在重特征值。\n\n每条路径上的二阶递推把内部顶点处的值表示为端点处的值与该路径上紧随端点的第一个值的函数。证明施加两个端点方程后计算剩余自由度，并对那些无法由两端值经递推确定其初值的路径分情形处理。由此得到特征空间的维数至多为二，而两个矩阵均为实对称矩阵，所以该维数也等于代数重数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 437–452, 454–457",
+        "path": "README.md",
+        "prior_credit": "Haobo Ma and Wenlin Zhang prove the uniform bound in their study of Problem 29 of Alfuraidan, Khan and Sauras-Altuzarra. The paper cites earlier theta characteristic-polynomial formulas by Liu and Lu and related circuit-rank bounds for even integer eigenvalues by Batal.",
+        "revision": "314ea2f986550c517c2110eec2693f96402fb859",
+        "sha256": "6ed06a3862df270cefc1a57c403436f2ca579b58816dc902eeba2a2e01e95623"
+      },
+      "state": "preparing",
+      "target_digest": "474bdb59a5d6bf98ab41bab241bd2c947219418fe4d78babb7be976ce50b82b6"
+    }
+  }
 }
